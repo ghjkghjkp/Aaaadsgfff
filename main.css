@@ -1,0 +1,61 @@
+body {
+    background: #e6eaf2;
+    color: #202b45;
+    font-size: 18px;
+}
+
+h1 {
+    color: #183b70;
+}
+
+h2 {
+    color: #28558c;
+}
+
+.header {
+    background: #c5d6ed;
+    padding: 15px;
+}
+
+nav li {
+    line-height: 1.8;
+    font-size: 20px;
+}
+
+a {
+    color: #174d91;
+}
+
+a:hover {
+    color: #d05b35;
+}
+
+.categories > li {
+    color: #183b70;
+    line-height: 1.5;
+    font-size: 20px;
+}
+
+.categories li li {
+    color: #202b45;
+    font-size: 18px;
+}
+
+p {
+    font-size: 18px;
+}
+
+input, textarea {
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+textarea {
+    width: 250px;
+    height: 100px;
+}
+
+button {
+    padding: 8px;
+    margin-top: 10px;
+}
